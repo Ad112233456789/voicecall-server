@@ -1,0 +1,317 @@
+
+<!DOCTYPE html> 
+<html lang="ar" dir="rtl">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=0.60">
+    <meta charset="UTF-8">
+    <title>دعاء للمتوفى عادل الشمري</title>
+    <style>
+        /* استيراد الخطوط بشكل صحيح */
+        @import url('https://fonts.googleapis.com');
+
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #04070a; 
+            font-family: 'Amiri', serif;
+            overflow: hidden;
+        }
+
+        .bg-light {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at center, #111d2b 0%, #04070a 100%);
+            z-index: -1;
+        }
+
+        .dua-container {
+            position: relative;
+            width: 500px;
+            max-width: 90%;
+            padding: 40px;
+            background: rgba(15, 20, 25, 0.85);
+            border: 1px solid #d4af37;
+            border-radius: 40px 0 40px 0;
+            text-align: center;
+            box-shadow: 0 0 40px rgba(212, 175, 55, 0.15);
+            animation: slideIn 1.2s ease;
+            z-index: 1;
+        }
+
+        .ornament {
+            position: absolute;
+            color: #d4af37;
+            font-size: 25px;
+            opacity: 0.6;
+        }
+        .top-right { top: 15px; right: 15px; }
+        .bottom-left { bottom: 15px; left: 15px; }
+
+        .bismillah {
+            font-family: 'Aref Ruqaa', serif;
+            color: #d4af37;
+            font-size: 2.2em;
+            margin-bottom: 15px;
+        }
+
+        .intro-text {
+            color: #c5a059;
+            font-size: 1em;
+            margin-bottom: 5px;
+        }
+
+        .name {
+            font-size: 2.2em;
+            color: #ffffff;
+            font-weight: bold;
+            margin-bottom: 20px;
+            text-shadow: 0 0 10px rgba(255,255,255,0.1);
+        }
+
+        .dua-content {
+            color: #e0e0e0;
+            font-size: 1.3em;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .dua-content b { color: #d4af37; }
+
+        /* منطقة الصدقة */
+        .charity-box {
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px dashed rgba(212, 175, 55, 0.3);
+        }
+
+        .charity-text {
+            color: #c5a059;
+            font-size: 1.1em;
+            margin-bottom: 15px;
+        }
+
+        /* الزر الفخم */
+        .donate-btn {
+            background: linear-gradient(45deg, #bf953f, #fcf6ba, #b38728);
+            color: #1a1a1a;
+            border: none;
+            padding: 12px 35px;
+            font-size: 1.2em;
+            font-family: 'Amiri', serif;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+            position: relative;
+            overflow: hidden;
+            animation: pulse 2s infinite;
+        }
+
+        .donate-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.5);
+            color: #000;
+        }
+
+        /* لمعة الزر */
+        .donate-btn::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: rgba(255,255,255,0.2);
+            transform: rotate(45deg);
+            transition: 0.5s;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        #stars-canvas {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fullscreen-container{
+position:absolute;
+top:15px;
+left:15px;
+display:flex;
+align-items:center;
+gap:10px;
+}
+.fullscreen-container {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.fullscreen-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 215, 0, .5);
+  background: rgba(0, 0, 0, .45);
+  color: gold;
+  font-size: 20px;
+  backdrop-filter: blur(1px);
+  box-shadow: 0 0 15px rgba(255, 215, 0, .3);
+  transition: .3s;
+}
+
+.fullscreen-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px gold;
+}
+
+.fullscreen-label {
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-size: 13px;
+  color: #FFD700;
+  
+  background:
+    linear-gradient(90deg,
+      rgba(255, 215, 0, .15),
+      rgba(255, 255, 255, .05));
+  
+  border: 1px solid rgba(255, 215, 0, .3);
+  
+  backdrop-filter: blur(10px);
+  
+  box-shadow: 0 0 15px rgba(255, 215, 0, .2);
+  
+  transition: .4s;
+}
+    </style>
+</head>
+<body>
+
+    <div class="bg-light"></div>
+    <canvas id="stars-canvas"></canvas>
+
+    <div class="dua-container">
+        <div class="ornament top-right">✦</div>
+        <div class="ornament bottom-left">✦</div>
+        
+        <div class="bismillah">﷽</div>
+        <div class="intro-text">دعاء في شهر رمضان المبارك لـ</div>
+        <div class="name">عادل بندر الجنيدي الشمري</div>
+
+        <div class="dua-content">
+            اللهم يا حنان يا منان، ارحم <b>عادل بندر الجنيدي الشمري</b> رحمةً تسع السماوات والأرض. 
+            اللهم اجعل قبره في هذا الشهر الفضيل ضياءً ونوراً، وفسحةً وسروراً. 
+            اللهم أنزله منازل الصديقين والشهداء، واجعل الفردوس الأعلى هي داره ومستقره.
+        </div>
+
+        <div class="charity-box">
+            <div class="charity-text">
+                تصدق عن <b>عادل بندر الجنيدي الشمري</b> <br> كتب الله لنا ولكم الأجر
+            </div>
+            <button class="donate-btn" onclick="window.open('https://ehsan.sa/donationcampaign/details/1704873', '_blank')">تصدق الآن</button>
+        </div>
+    </div>
+<div class="fullscreen-container" onclick="toggleFullscreen()">
+  
+  <button class="fullscreen-btn" id="fsIcon">
+    ⛶
+  </button>
+  
+  <div class="fullscreen-label" id="fsLabel">
+    هل تريد ملء الشاشة؟
+  </div>
+  
+</div>
+  
+</div>
+    <script>
+        const canvas = document.getElementById('stars-canvas');
+        const ctx = canvas.getContext('2d');
+        let stars = [];
+
+        function init() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            stars = [];
+            for(let i=0; i<100; i++) {
+                stars.push({
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * canvas.height,
+                    size: Math.random() * 2,
+                    opacity: Math.random(),
+                    speed: 0.005 + Math.random() * 0.01
+                });
+            }
+        }
+
+        function draw() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            stars.forEach(s => {
+                ctx.fillStyle = `rgba(212, 175, 55, ${s.opacity})`;
+                ctx.beginPath();
+                ctx.arc(s.x, s.y, s.size, 0, Math.PI*2);
+                ctx.fill();
+                s.opacity += s.speed;
+                if(s.opacity > 1 || s.opacity < 0) s.speed = -s.speed;
+            });
+            requestAnimationFrame(draw);
+        }
+
+        init();
+        draw();
+        window.onresize = init;
+    </script>
+<script>
+
+let isFullscreen = false;
+
+function toggleFullscreen(){
+
+const label = document.getElementById("fsLabel");
+const icon = document.getElementById("fsIcon");
+
+if(!isFullscreen){
+
+document.documentElement.requestFullscreen();
+
+label.textContent = "هل تريد تصغير ملء الشاشة؟";
+icon.textContent = "⛶";
+
+isFullscreen = true;
+
+}else{
+
+document.exitFullscreen();
+
+label.textContent = "هل تريد ملء الشاشة؟";
+icon.textContent = "⛶";
+
+isFullscreen = false;
+
+}
+
+}
+
+</script>
+</body>
+</html>
